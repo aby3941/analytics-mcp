@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "analytics-mcp"
+version = "0.1.0"
+description = "An MCP server that lets AI assistants answer business questions from a company database safely: semantic-layer metrics, guarded read-only SQL, audit log and agent evals."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=2.3",
+    "psycopg[binary]>=3.2",
+    "python-dotenv>=1.0",
+    "sqlglot>=30.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "ruff>=0.8"]
+
+[project.scripts]
+amcp = "analytics_mcp.cli:main"
+analytics-mcp = "analytics_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not integration'"
+markers = ["integration: needs a running Postgres (make db-up)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["analytics_mcp"]

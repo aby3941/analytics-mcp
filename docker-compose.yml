@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: amcp
+      POSTGRES_PASSWORD: amcp
+      POSTGRES_DB: amcp
+    ports:
+      - "5435:5432"
+    volumes:
+      - amcp-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U amcp -d amcp"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  amcp-pgdata:
