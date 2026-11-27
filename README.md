@@ -144,6 +144,18 @@ src/analytics_mcp/
 evals/           30 questions with ground-truth SQL, 12 attacks, results
 ```
 
+## How this was built
+
+Built with AI coding agents (Claude Code), spec-first and test-first, with each role kept separate:
+
+1. **Spec first.** [`docs/SPEC.md`](docs/SPEC.md) defined every interface, rule and edge case before any code existed.
+2. **Tests from the spec.** One agent wrote the tests from the spec alone. It then proved them: it broke a throwaway implementation in 59 different ways on purpose, most of them attempts to get past the SQL guard, and checked that every break was caught.
+3. **Code to pass them.** A different agent wrote the implementation and was not allowed to edit the tests.
+4. **Independent security review.** A third agent attacked the server directly (see [Security review](#security-review-attacking-it-directly)). It found the parser-differential bypasses, which were fixed and pinned with new tests.
+5. **Measured, not claimed.** The ground-truth SQL for the 30 eval questions was written separately from the server's metric code, and every number in this README comes from an eval run.
+
+Keeping the test writer, the implementer and the reviewer separate means the tests don't just mirror the code. Every claim is also checked by someone who didn't write it.
+
 ## Limitations and next steps
 
 - **Synthetic data:** one company, two years. The next step is a messier real-world schema with more tables and ambiguous column names.
