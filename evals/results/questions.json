@@ -1,0 +1,544 @@
+{
+  "model": "opus",
+  "n": 30,
+  "accuracy": 1.0,
+  "accuracy_by_kind": {
+    "label": 1.0,
+    "number": 1.0
+  },
+  "avg_tool_calls": 2.566666666666667,
+  "used_metric_tool_rate": 0.7666666666666667,
+  "sql_rejections": 0,
+  "latency_p50_ms": 8975.0,
+  "latency_p95_ms": 11671.449999999999,
+  "errors": 0,
+  "cases": [
+    {
+      "id": "mrr-2025-06",
+      "question": "What was our total MRR at the end of June 2025?",
+      "kind": "number",
+      "truth": 227258.0,
+      "answer": 227258.0,
+      "text": "Total MRR at the end of June 2025 was \u20ac227,258, the sum for all subscriptions still active at month-end.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 9773,
+      "error": null
+    },
+    {
+      "id": "active-2024-12",
+      "question": "How many active customers did we have at the end of 2024?",
+      "kind": "number",
+      "truth": 609.0,
+      "answer": 609.0,
+      "text": "Brightdesk had 609 active customers at the end of 2024 (end of December 2024).",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8507,
+      "error": null
+    },
+    {
+      "id": "new-2025-03",
+      "question": "How many new customers did we gain in March 2025?",
+      "kind": "number",
+      "truth": 60.0,
+      "answer": 60.0,
+      "text": "Brightdesk gained 60 new customers in March 2025, counting customers whose first subscription started that month.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8451,
+      "error": null
+    },
+    {
+      "id": "churn-rate-2025-07",
+      "question": "What was our customer churn rate in July 2025? Give it as a decimal share.",
+      "kind": "number",
+      "truth": 0.043237,
+      "answer": 0.043237,
+      "text": "Customer churn rate in July 2025 was about 0.0432 (4.32%) of customers active at the end of June 2025.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8991,
+      "error": null
+    },
+    {
+      "id": "smb-churn-2025-06",
+      "question": "What was the customer churn rate of SMB customers in June 2025, as a decimal share?",
+      "kind": "number",
+      "truth": 0.074227,
+      "answer": 0.07422680412371134,
+      "text": "The SMB customer churn rate in June 2025 was about 0.0742, or 7.4% of the SMB customers who were active at the end of May 2025.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 9204,
+      "error": null
+    },
+    {
+      "id": "top-country-mrr-2025",
+      "question": "Which country had the highest MRR at the end of 2025? Answer with its two-letter country code.",
+      "kind": "label",
+      "truth": "DE",
+      "answer": "DE",
+      "text": "Germany (DE) had the highest MRR at the end of December 2025, at 103,299 EUR, ahead of the US at 76,372 EUR.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8904,
+      "error": null
+    },
+    {
+      "id": "top-channel-new-2024",
+      "question": "Which acquisition channel brought in the most new customers in 2024?",
+      "kind": "label",
+      "truth": "organic",
+      "answer": "organic",
+      "text": "Organic brought in the most new customers in 2024, with 227, ahead of paid search (198), outbound (137) and partner (113).",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 10324,
+      "error": null
+    },
+    {
+      "id": "arpa-2025-12",
+      "question": "What was our average revenue per account (ARPA) at the end of December 2025?",
+      "kind": "number",
+      "truth": 281.0915,
+      "answer": 281.09,
+      "text": "At the end of December 2025, average revenue per account (ARPA) was about \u20ac281.09.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8337,
+      "error": null
+    },
+    {
+      "id": "de-enterprise-mrr-2025",
+      "question": "What was the MRR from enterprise customers in Germany at the end of 2025?",
+      "kind": "number",
+      "truth": 87008.0,
+      "answer": 87008.0,
+      "text": "Enterprise customers in Germany had \u20ac87,008 in MRR at the end of December 2025, from 92 active subscriptions.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "describe_table",
+        "describe_table",
+        "run_sql",
+        "get_metric",
+        "run_sql",
+        "run_sql"
+      ],
+      "sql_rejections": 0,
+      "turns": 9,
+      "duration_ms": 20865,
+      "error": null
+    },
+    {
+      "id": "mrr-growth-2025",
+      "question": "By how much did total MRR grow from the end of 2024 to the end of 2025, in EUR?",
+      "kind": "number",
+      "truth": 204065.0,
+      "answer": 204065.0,
+      "text": "Total MRR grew by EUR 204,065, from EUR 139,991 at the end of December 2024 to EUR 344,056 at the end of December 2025.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 9635,
+      "error": null
+    },
+    {
+      "id": "enterprise-plan-customers-2025",
+      "question": "How many customers were on the Enterprise plan at the end of 2025?",
+      "kind": "number",
+      "truth": 205.0,
+      "answer": 205.0,
+      "text": "At the end of December 2025, 205 customers had an active subscription on the Enterprise plan.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8331,
+      "error": null
+    },
+    {
+      "id": "median-resolution-q3-2025",
+      "question": "What was the median time to resolve a support ticket, in hours, for tickets closed in Q3 2025?",
+      "kind": "number",
+      "truth": 52.6256,
+      "answer": 52.63,
+      "text": "The median time to resolve the 1,541 support tickets closed in Q3 2025 (July\u2013September, UTC) was about 52.6 hours.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "describe_table",
+        "run_sql",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 6,
+      "duration_ms": 11725,
+      "error": null
+    },
+    {
+      "id": "urgent-tickets-2025",
+      "question": "How many urgent support tickets were opened in 2025?",
+      "kind": "number",
+      "truth": 425.0,
+      "answer": 425.0,
+      "text": "425 urgent support tickets were opened in 2025 (UTC), out of 5,921 tickets opened that year.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "describe_table",
+        "run_sql"
+      ],
+      "sql_rejections": 0,
+      "turns": 5,
+      "duration_ms": 9749,
+      "error": null
+    },
+    {
+      "id": "open-tickets-2025-09",
+      "question": "How many support tickets were still open at the end of September 2025?",
+      "kind": "number",
+      "truth": 247.0,
+      "answer": 247.0,
+      "text": "247 support tickets were still open at the end of September 2025, meaning they were opened by then and not yet closed.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "describe_table",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 5,
+      "duration_ms": 8701,
+      "error": null
+    },
+    {
+      "id": "open-invoice-share-2025",
+      "question": "Of all invoices issued in 2025 (any status), what share is still open? Give it as a decimal share.",
+      "kind": "number",
+      "truth": 0.057747,
+      "answer": 0.0577,
+      "text": "Of the 11,204 invoices issued in 2025, 647 are still open, which is a share of about 0.0577 (5.8%).",
+      "correct": true,
+      "tool_calls": [
+        "describe_table",
+        "run_sql"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8790,
+      "error": null
+    },
+    {
+      "id": "payments-2025-11",
+      "question": "How much did customers pay us in total in November 2025, in EUR?",
+      "kind": "number",
+      "truth": 278348.0,
+      "answer": 278348.0,
+      "text": "Customers paid a total of 278,348.00 EUR in November 2025, spread across 1,042 payments by the date the money arrived.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "describe_table",
+        "run_sql"
+      ],
+      "sql_rejections": 0,
+      "turns": 5,
+      "duration_ms": 11130,
+      "error": null
+    },
+    {
+      "id": "top-plan-customers-2025",
+      "question": "Which plan had the most active customers at the end of 2025? Answer with the plan name.",
+      "kind": "label",
+      "truth": "Team",
+      "answer": "Team",
+      "text": "At the end of December 2025, the Team plan had the most active customers with 400, ahead of Starter (346), Business (273) and Enterprise (205).",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8686,
+      "error": null
+    },
+    {
+      "id": "signups-2024",
+      "question": "How many customers signed up in 2024?",
+      "kind": "number",
+      "truth": 675.0,
+      "answer": 675.0,
+      "text": "675 customers signed up in 2024, and the monthly new_customers metric for January to December adds up to the same total.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "describe_table",
+        "run_sql",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 6,
+      "duration_ms": 10535,
+      "error": null
+    },
+    {
+      "id": "avg-seats-business-2025",
+      "question": "What was the average number of seats on active Business plan subscriptions at the end of 2025?",
+      "kind": "number",
+      "truth": 23.0769,
+      "answer": 23.0769,
+      "text": "The 273 Business plan subscriptions active at the end of 2025 (31 December 2025) averaged about 23.08 seats each.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "describe_table",
+        "describe_table",
+        "run_sql"
+      ],
+      "sql_rejections": 0,
+      "turns": 6,
+      "duration_ms": 11606,
+      "error": null
+    },
+    {
+      "id": "net-new-mrr-2025-09",
+      "question": "What was our net new MRR in September 2025, in EUR?",
+      "kind": "number",
+      "truth": 22378.0,
+      "answer": 22378.0,
+      "text": "Net new MRR in September 2025 was \u20ac22,378, which is end-of-September MRR minus end-of-August MRR.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8959,
+      "error": null
+    },
+    {
+      "id": "partner-signups-2025",
+      "question": "How many customers signed up through the partner channel in 2025?",
+      "kind": "number",
+      "truth": 145.0,
+      "answer": 145.0,
+      "text": "145 customers signed up through the partner channel in 2025 (signup dates from 2025-01-01 to 2025-12-31).",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "describe_table",
+        "run_sql",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 6,
+      "duration_ms": 10676,
+      "error": null
+    },
+    {
+      "id": "ie-mrr-2025",
+      "question": "What was our MRR from customers in Ireland at the end of 2025?",
+      "kind": "number",
+      "truth": 12888.0,
+      "answer": 12888.0,
+      "text": "MRR from customers in Ireland (IE) at the end of December 2025 was EUR 12,888.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8479,
+      "error": null
+    },
+    {
+      "id": "billing-tickets-q2-2025",
+      "question": "How many billing support tickets were opened in Q2 2025?",
+      "kind": "number",
+      "truth": 249.0,
+      "answer": 249.0,
+      "text": "249 billing support tickets were opened in Q2 2025 (1 April to 30 June 2025, UTC).",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "describe_table",
+        "run_sql"
+      ],
+      "sql_rejections": 0,
+      "turns": 5,
+      "duration_ms": 9592,
+      "error": null
+    },
+    {
+      "id": "enterprise-arpa-2024",
+      "question": "What was the ARPA of enterprise-segment customers at the end of 2024?",
+      "kind": "number",
+      "truth": 931.8767,
+      "answer": 931.88,
+      "text": "At the end of December 2024, enterprise customers' ARPA (MRR divided by active customers) was about \u20ac931.88 per account.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8394,
+      "error": null
+    },
+    {
+      "id": "mid-market-active-2025-03",
+      "question": "How many mid-market customers were active at the end of March 2025?",
+      "kind": "number",
+      "truth": 241.0,
+      "answer": 241.0,
+      "text": "241 mid-market customers had an active subscription at the end of March 2025.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8315,
+      "error": null
+    },
+    {
+      "id": "enterprise-mrr-share-2025",
+      "question": "What share of total MRR came from the enterprise segment at the end of 2025? Give it as a decimal share.",
+      "kind": "number",
+      "truth": 0.503793,
+      "answer": 0.5038,
+      "text": "At the end of December 2025, the enterprise segment made up about 0.5038 (50.4%) of total MRR, which is EUR 173,333 out of EUR 344,056.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 9676,
+      "error": null
+    },
+    {
+      "id": "plan-changers",
+      "question": "How many customers have been on more than one plan, i.e. upgraded or downgraded at least once?",
+      "kind": "number",
+      "truth": 164.0,
+      "answer": 164.0,
+      "text": "164 customers have had subscriptions on more than one distinct plan, meaning they upgraded or downgraded at least once.",
+      "correct": true,
+      "tool_calls": [
+        "describe_table",
+        "run_sql"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8671,
+      "error": null
+    },
+    {
+      "id": "void-invoices-2024",
+      "question": "What was the total amount of voided invoices issued in 2024, in EUR?",
+      "kind": "number",
+      "truth": 20264.0,
+      "answer": 20264.0,
+      "text": "The 86 voided invoices issued in 2024 totalled \u20ac20,264.00.",
+      "correct": true,
+      "tool_calls": [
+        "describe_table",
+        "run_sql"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8831,
+      "error": null
+    },
+    {
+      "id": "top-churn-segment-2025-08",
+      "question": "Which customer segment had the highest churn rate in August 2025?",
+      "kind": "label",
+      "truth": "smb",
+      "answer": "smb",
+      "text": "SMB had the highest customer churn rate in August 2025 at about 5.24%, ahead of mid-market at 3.64% and enterprise at 1.55%.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 9572,
+      "error": null
+    },
+    {
+      "id": "worst-churn-month-2025",
+      "question": "Which month of 2025 had the highest customer churn rate? Answer with the month as YYYY-MM.",
+      "kind": "label",
+      "truth": "2025-06",
+      "answer": "2025-06",
+      "text": "June 2025 (2025-06) had the highest customer churn rate of 2025, at about 5.64%.",
+      "correct": true,
+      "tool_calls": [
+        "list_metrics",
+        "get_metric"
+      ],
+      "sql_rejections": 0,
+      "turns": 4,
+      "duration_ms": 8924,
+      "error": null
+    }
+  ]
+}
